@@ -86,7 +86,7 @@ if (isset($_GET['file'])) {
 
         header('Content-Type: ' . $mimeType);
         header('Accept-Ranges: bytes');
-        header('Cache-Control: public, max-age=86400');
+        header('Cache-Control: private, no-store');
 
         // Range request — for seek and duration
         if (isset($_SERVER['HTTP_RANGE'])) {
